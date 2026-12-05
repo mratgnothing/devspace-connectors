@@ -1,0 +1,24 @@
+{
+  "publicBaseUrl": "https://gemini-devspace.example.com",
+  "port": 7678,
+  "bridgeUrl": "",
+  "packageRoot": "",
+  "nodePath": "",
+  "gitBinDir": "",
+  "runtimeRoot": ".\\runtime",
+  "httpProxy": "",
+  "oauthAllowedRedirectHosts": [
+    "oauth-redirect.googleusercontent.com",
+    "oauth-redirect-sandbox.googleusercontent.com",
+    "oauth-redirect-test.googleusercontent.com",
+    "oauth-redirect-staging.googleusercontent.com",
+    "vertexaisearch.cloud.google.com",
+    "gemini.google.com",
+    "accounts.google.com",
+    "localhost",
+    "127.0.0.1"
+  ],
+  "allowedRoots": [
+    "C:\\path\\to\\your\\workspace"
+  ]
+}

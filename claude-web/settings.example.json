@@ -1,0 +1,14 @@
+{
+  "publicBaseUrl": "https://claude-devspace.example.com",
+  "port": 7677,
+  "bridgeUrl": "",
+  "packageRoot": "",
+  "nodePath": "",
+  "gitBinDir": "",
+  "runtimeRoot": ".\\runtime",
+  "httpProxy": "",
+  "requireAdmin": false,
+  "allowedRoots": [
+    "C:\\path\\to\\your\\workspace"
+  ]
+}

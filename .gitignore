@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Local per-machine configuration (copy from *.example.*)
+*/settings.json
+*/worker/wrangler.jsonc
+chatgpt-openai-tunnel/profiles/devspace.yaml
+
+# Runtime state, logs, PIDs, and deployment outputs
+runtime/
+*/runtime/
+*/logs/
+*/secrets/
+*/bin/
+*.pid
+*.log
+state.json
+*/state.json
+process-state.json
+*/process-state.json
+deployment.json
+*/deployment.json
+verification-*.json
+*/verification-*.json
+
+# Encrypted secrets and databases
+*.dpapi
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+cloudflare-context.json
+.acl-locked.marker
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

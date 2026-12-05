@@ -1,0 +1,16 @@
+{
+  "name": "devspace-connectors",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Connect a local DevSpace MCP coding workspace to ChatGPT, Claude Web, and Gemini Web.",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "undici": "^7.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

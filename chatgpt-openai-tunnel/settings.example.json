@@ -1,0 +1,14 @@
+{
+  "port": 7676,
+  "tunnelHealthPort": 8765,
+  "packageRoot": "",
+  "nodePath": "",
+  "gitBinDir": "",
+  "tunnelClientPath": ".\\bin\\tunnel-client.exe",
+  "profileFile": ".\\profiles\\devspace.yaml",
+  "runtimeRoot": ".\\runtime",
+  "httpProxy": "",
+  "allowedRoots": [
+    "C:\\path\\to\\your\\workspace"
+  ]
+}
